@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>Weather app</h1>
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="enter city name">
+            <button id="searchBtn">search</button>
+
+        </div>
+        <p id="message"></p>
+        <div id="weatherCard" class="weather-card hidden">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" alt="weather icon"/>
+            <p id="temperature" class="temp"></p>
+            <p id="description" class="description"></p>
+            <div class="details">
+               <div>
+                <span>feels like</span>
+                <strong id="feelsLike"></strong>
+               </div>
+               <div>
+                <span>humidity</span>
+                <strong id="humidity"></strong>
+               </div>
+               <div>
+                <span>wind</span>
+                <strong id="wind"></strong>
+               </div>
+            </div> 
+        </div>
+      
+    </div>
+    <footer>copyright@Damaris2026</footer>
+    <script src="script.js"></script>
+</body>
+</html>
